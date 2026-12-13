@@ -7,16 +7,21 @@ path = "fiberkit/__init__.py"
 
 [project]
 name = "fiberkit"
-dynamic = ["version"]
-description = "Fiber Kit - moment curvature analysis for reinforced concrete, steel, wood, etc."
+version = "2.0.1"
+license = "MIT"
+license-files = ["LICENSE", "DISCLAIMER.md"]
+description = "Educational python tool for exploring moment curvature analysis for reinforced concrete, steel, wood, etc."
 authors = [
   { name="wcfrobert", email="temprobertdev@gmail.com" },
 ]
 readme = "README.md"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Development Status :: 7 - Inactive",
+    "Intended Audience :: Education",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering",
 ]
 requires-python = ">=3.7"
 dependencies = [
@@ -35,6 +40,7 @@ keywords = [
     "moment curvature",
     "PM Interaction",
     "fiber",
+    "educational"
 ]
 
 [project.urls]
